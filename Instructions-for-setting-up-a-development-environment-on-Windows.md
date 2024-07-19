@@ -9,7 +9,7 @@ The image attached displays the output of the `winver` command in PowerShell, in
 
 ## Using Windows PowerShell
 
-We use Windows PowerShell to execute a variety of commands for running programs like `git`, `julia`, `make`, and more. To open Windows PowerShell, press the Windows key and type `Windows PowerShell`. Refer to the image provided below for guidance.
+We use Windows PowerShell to execute a variety of commands for running programs like `git`, `julia`, `make`, `code` and more. To open Windows PowerShell, press the Windows key and type `Windows PowerShell`. Refer to the image provided below for guidance.
 
 For a simple exercise, type `echo Hello`. The output will be `Hello`.
 
