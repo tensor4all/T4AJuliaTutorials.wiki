@@ -129,21 +129,31 @@ The `ls` command displays a list of all files and directories in the current dir
 
 ![image](https://github.com/user-attachments/assets/4233b286-ee86-4c5c-bb15-463678ba1213)
 
-### Substep 1.2: Install Your Preferred IDE
+Finally, to display the path of the current directory, run `pwd` command:
 
-(Provide similar steps for installing the IDE of your choice.)
+```powershell
+PS C:\Users\teras\T4AJuliaTutorials> pwd
 
-## Step 2: Configure Your IDE
+Path
+----
+C:\Users\teras\T4AJuliaTutorials
+``
 
-(Provide steps on how to configure the IDE.)
+## Install GNU Make
 
-## Step 3: Clone Your Project Repository
+The EZWinPorts project offers numerous valuable ports of the latest versions of GNU and Unix software. GNU Make can be installed using the following command:
 
-(Provide steps on how to clone the project repository.)
+```powershell
+PS> winget install --id ezwinports.make -e --source winget
+```
 
-## Step 4: Install Project Dependencies
+To use the `make` command, it is necessary to close the current session of Windows PowerShell and reopen it.
 
-(Provide steps on how to install project dependencies.)
+![image](https://github.com/user-attachments/assets/53cbbdbd-7269-4797-b40d-5daf07679a00)
+
+## Install Visual Studio Code
+
+TBD
 
 ## Conclusion
 
