@@ -9,7 +9,7 @@ The image attached displays the output of the `winver` command in PowerShell, in
 
 ![image](https://github.com/user-attachments/assets/ca6cf575-2d24-4b37-835a-a89ef171fc28)
 
-## Open Windows PowerShell
+## Using Windows PowerShell
 
 We use Windows PowerShell to execute a variety of commands for running programs like `git`, `julia`, `make`, and more. To open Windows PowerShell, press the Windows key and type `Windows PowerShell`. Refer to the image provided below for guidance.
 
@@ -92,6 +92,28 @@ PS > # Back to Windows PowerShell
 ```
 
 See [The Julia REPL](https://docs.julialang.org/en/v1/stdlib/REPL/) in the official Julia documentation to learn more.
+
+## Install Git
+
+Git is a distributed version control system. We follow [this instruction](https://git-scm.com/download/win) to download `git` command using `winget`.
+
+```powershell
+PS> winget install --id Git.Git -e --source winget
+```
+
+You'll be required to have administrator rights to install Git.
+
+To use the `git` command, it is necessary to close the current session of Windows PowerShell and reopen it. Let's type `git --version` to confirm that Git is installed properly.
+
+```
+PS> git --version
+git version 2.45.2.windows.1
+PS>
+```
+
+## Clone T4AJuliaTutorials
+
+
 
 1. Visit the Git download page.
 2. Download the installer for your Windows version.
