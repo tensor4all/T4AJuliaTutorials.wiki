@@ -91,6 +91,8 @@ julia> exit()
 PS > # Back to Windows PowerShell
 ```
 
+See [The Julia REPL](https://docs.julialang.org/en/v1/stdlib/REPL/) in the official Julia documentation to learn more.
+
 1. Visit the Git download page.
 2. Download the installer for your Windows version.
 3. Run the installer and follow the prompts to install Git.
