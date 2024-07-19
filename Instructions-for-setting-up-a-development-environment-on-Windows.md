@@ -141,7 +141,7 @@ C:\Users\teras\T4AJuliaTutorials
 
 ## Install GNU Make
 
-The EZWinPorts project offers numerous valuable ports of the latest versions of GNU and Unix software. GNU Make can be installed using the following command:
+The `make` command is utilized as a task runner to convert `*.jl` files to `*.ipynb` and build our project using jupyter book locally. The [EZWinPorts project](https://sourceforge.net/projects/ezwinports/) offers numerous valuable ports of the latest versions of GNU and Unix software. GNU Make can be installed using the following command:
 
 ```powershell
 PS> winget install --id ezwinports.make -e --source winget
@@ -153,7 +153,31 @@ To use the `make` command, it is necessary to close the current session of Windo
 
 ## Install Visual Studio Code
 
-TBD
+```powershell
+PS> winget install -e --id Microsoft.VisualStudioCode
+```
+
+![image](https://github.com/user-attachments/assets/a5bb658e-66bb-42ed-983b-9b9844e54dd5)
+
+To launch Visual Studio Code using the `code` command, we must close the current Windows PowerShell session and reopen it. Typically, entering `code <path/to/directory>` will open Visual Studio Code and set `<path/to/directory>` as the project's root directory.
+
+```powershell
+PS C:\Users\teras> cd .\T4AJuliaTutorials\
+PS C:\Users\teras\T4AJuliaTutorials> pwd
+
+Path
+----
+C:\Users\teras\T4AJuliaTutorials
+
+
+PS C:\Users\teras\T4AJuliaTutorials> code .
+PS C:\Users\teras\T4AJuliaTutorials>
+```
+
+If you get a warning related to `Do you trust the authors of the files in this folder?`, click `Yes, I trust the authors`.
+
+![image](https://github.com/user-attachments/assets/eeed3f0d-32b0-48c1-8315-377cf540bf2e)
+
 
 ## Conclusion
 
