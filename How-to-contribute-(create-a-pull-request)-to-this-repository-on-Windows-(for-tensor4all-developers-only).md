@@ -143,3 +143,22 @@ In short `gh` command is great.
 
 TBD
 
+## Commit changes
+
+### Configure `user.email` and `user.name`
+
+If you commit changes on your machine for the first time, you will get the following error message: `Make sure you configure your "user.name" and "user.email" in git.`
+
+![image](https://github.com/user-attachments/assets/1dd89ca7-808b-4db9-a44c-f32b13c9134d)
+
+To resolve this issue, we should configure `user.name` and `user.email`. Open Windows PowerShell and run the following commands:
+
+```powershell
+PS> git config --global user.name "YourNameHere"
+PS> git config --global user.email "your-email-here@example.com"
+```
+
+Please refer to the official GitHub documentation [Setting your username in Git](https://docs.github.com/en/get-started/getting-started-with-git/setting-your-username-in-git) to learn more.
+
+
+
