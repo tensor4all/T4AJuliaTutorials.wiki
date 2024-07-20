@@ -60,7 +60,7 @@ https://github.com/cli/cli/releases/tag/v2.53.0
 PS>
 ```
 
-In the continuation of getting `gh` command, we [authenticate with a GitHub host](https://cli.github.com/manual/gh_auth_login) so that we can clone our repositories in tensor4all organization. Run the following command. During the authentication process, you will be prompted to provide additional information.
+Next, we [authenticate with a GitHub host](https://cli.github.com/manual/gh_auth_login) so that we can clone our repositories in tensor4all organization. Run the following command. During the authentication process, you will be prompted to provide additional information.
 
 ```powershell
 PS> gh auth login --git-protocol ssh --web
@@ -106,8 +106,7 @@ PS>
 
 ## Clone this repository
 
-In this section we assume we have installed `git` command on your Windows machine.
-To clone our repository, run the following command:
+In the continuation of getting `gh` command we clone `tensor4all/T4AJuliaTutorials` repository.
 
 ```powershell
 PS> gh repo clone tensor4all/T4AJuliaTutorials
@@ -136,7 +135,11 @@ git@github.com:tensor4all/T4AJuliaTutorials.git
 PS C:\Users\teras\work\tensor4all\T4AJuliaTutorials>
 ```
 
-It's important to note that the prefix `git@github.com:` signifies the use of the SSH protocol for pushing changes to remote Git repositories. While the HTTPS protocol allows cloning, it does NOT permit pushing changes.
+It's important to note that the prefix `git@github.com:` signifies the use of the SSH protocol for pushing changes to remote Git repositories. While the HTTPS protocol allows cloning, it does NOT permit pushing changes. If we use `gh repo clone` command, we only have to care about the name of repository to clone our desired target repository.
 
-If we use `gh repo clone` command, we only have to care about the name of repository to clone our desired target repository.
+In short `gh` command is great.
+
+## Create a branch
+
+TBD
 
