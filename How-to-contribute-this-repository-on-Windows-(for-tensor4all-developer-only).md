@@ -72,12 +72,37 @@ PS> gh auth login --git-protocol ssh --web
 Press Enter to open github.com in your browser... # Here press Enter
 ```
 
-By pressing Enter key, the default browser will open a web page that prompts us to input one time code 
+Pressing the Enter key will launch the default web browser, which will navigate to a page requesting the input of a one-time code.
 
 ![image](https://github.com/user-attachments/assets/0ecc512a-3c11-4b3b-9ddd-2cd67cc6b480)
 
+Afterward, you should follow the instructions displayed on the GitHub pages
 
+![image](https://github.com/user-attachments/assets/799ae75b-c067-4d84-8b16-9afab1a819e9)
 
+On the Windows PowerShell session we will see the following output:
+
+```powershell
+✓ Authentication complete.
+- gh config set -h github.com git_protocol ssh
+✓ Configured git protocol
+✓ Uploaded the SSH key to your GitHub account: xxxxxxxxxxxxxxx
+✓ Logged in as <Your GitHub Account>
+PS>
+```
+
+`gh auth status` shows the current active account and authentication state on each known GitHub host.
+
+```powershell
+PS> gh auth status
+github.com
+  ✓ Logged in to github.com account <GitHub Account>
+  - Active account: true
+  - Git operations protocol: ssh
+  - Token: gho_************************************
+  - Token scopes: 'admin:public_key', 'gist', 'read:org', 'repo'
+PS>
+```
 
 
 ## Clone this repository
