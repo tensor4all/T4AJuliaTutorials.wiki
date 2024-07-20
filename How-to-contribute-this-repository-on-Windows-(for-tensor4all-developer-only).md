@@ -104,19 +104,26 @@ github.com
 PS>
 ```
 
-
 ## Clone this repository
 
 In this section we assume we have installed `git` command on your Windows machine.
-To clone our repository, run the following command with SSH protocol:
+To clone our repository, run the following command:
 
 ```powershell
-PS> git clone git@github.com:tensor4all/T4AJuliaTutorials.git
+PS> gh repo clone tensor4all/T4AJuliaTutorials
 Cloning into 'T4AJuliaTutorials'...
-The authenticity of host 'github.com (...)' can't be established.
-ED25519 key fingerprint is ......
-This key is not known by any other names.
-Are you sure you want to continue connecting (yes/no/[fingerprint])?
+remote: Enumerating objects: 2123, done.
+remote: Counting objects: 100% (507/507), done.
+remote: Compressing objects: 100% (295/295), done.
+remote: Total 2123 (delta 260), reused 380 (delta 201), pack-reused 1616
+Receiving objects: 100% (2123/2123), 126.39 MiB | 11.29 MiB/s, done.
+Resolving deltas: 100% (946/946), done.
+PS C:\Users\teras\work\tensor4all>
 ```
 
+Since we have configured to GitHub CLI so that we use SSH protocol by default, this should be equivalent to running the following command:
+
+```
+PS C:\Users\teras\work\tensor4all> git clone git@github.com:tensor4all/T4AJuliaTutorials.git
+```
 
