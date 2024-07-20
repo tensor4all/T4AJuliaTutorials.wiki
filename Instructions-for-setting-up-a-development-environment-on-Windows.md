@@ -99,7 +99,9 @@ Git is a distributed version control system. We follow [this instruction](https:
 PS> winget install --id Git.Git -e --source winget
 ```
 
-You'll be required to have administrator rights to install Git.
+![image](https://github.com/user-attachments/assets/87f2f11a-5c78-4fb8-a3c1-cce3ce82d287)
+
+The installer will request to run as administrator, expect a prompt.
 
 To use the `git` command, it is necessary to close the current session of Windows PowerShell and reopen it. Let's type `git --version` to confirm that Git is installed properly.
 
