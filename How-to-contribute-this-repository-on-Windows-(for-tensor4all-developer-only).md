@@ -32,6 +32,54 @@ C:\Users\teras\work\tensor4all
 
 ```
 
+## Install GitHub CLI
+
+To submit pull requests and make changes to repositories within tensor4all, it's necessary to clone the repository using the SSH protocol. This allows us to push local changes to the remote repository on GitHub. In principle, this involves creating an SSH key and adding the public key to GitHub. GitHub offers the GitHub CLI, known as the `gh auth login` command, to authenticate with your GitHub account.
+
+We follow [this instruction](https://github.com/cli/cli?tab=readme-ov-file#windows) to install `gh` command.
+
+```powershell
+PS> winget install --id GitHub.cli
+``` 
+
+Here is a screenshot showing the procedures for installing the GitHub CLI.
+
+![image](https://github.com/user-attachments/assets/e0ef1c27-55f6-4b7a-a4a7-2001bad2e624)
+
+As described in [this instruction](https://github.com/cli/cli?tab=readme-ov-file#windows) we have to open a new Windows PowerShell session.
+
+> Note
+> The Windows installer modifies your PATH. When using Windows Terminal, you will need to open a new window for the changes to take effect.
+
+To confirm that the `gh` command is installed properly, you can execute the following command:
+
+```powershell
+PS> gh --version
+gh version 2.53.0 (2024-07-17)
+https://github.com/cli/cli/releases/tag/v2.53.0
+PS>
+```
+
+In the continuation of getting `gh` command, we [authenticate with a GitHub host](https://cli.github.com/manual/gh_auth_login) so that we can clone our repositories in tensor4all organization. Run the following command. During the authentication process, you will be prompted to provide additional information.
+
+```powershell
+PS> gh auth login --git-protocol ssh --web
+? Generate a new SSH key to add to your GitHub account? Yes # type y if fine
+? Enter a passphrase for your new SSH key (Optional): # Just press Enter key is fine
+? Title for your SSH key: (GitHub CLI) KeyMyWindowsLaptop # configure as your preference
+
+! First copy your one-time code: <ONE-TIME CODE>
+Press Enter to open github.com in your browser... # Here press Enter
+```
+
+By pressing Enter key, the default browser will open a web page that prompts us to input one time code 
+
+![image](https://github.com/user-attachments/assets/0ecc512a-3c11-4b3b-9ddd-2cd67cc6b480)
+
+
+
+
+
 ## Clone this repository
 
 In this section we assume we have installed `git` command on your Windows machine.
