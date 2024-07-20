@@ -123,7 +123,20 @@ PS C:\Users\teras\work\tensor4all>
 
 Since we have configured to GitHub CLI so that we use SSH protocol by default, this should be equivalent to running the following command:
 
-```
+```powershell
 PS C:\Users\teras\work\tensor4all> git clone git@github.com:tensor4all/T4AJuliaTutorials.git
 ```
+
+We can confirm the URL for remote Git repository `git@github.com:tensor4all/T4AJuliaTutorials.git`
+
+```powershell
+PS C:\Users\teras\work\tensor4all> cd .\T4AJuliaTutorials\
+PS C:\Users\teras\work\tensor4all\T4AJuliaTutorials> git remote get-url origin
+git@github.com:tensor4all/T4AJuliaTutorials.git
+PS C:\Users\teras\work\tensor4all\T4AJuliaTutorials>
+```
+
+It's important to note that the prefix `git@github.com:` signifies the use of the SSH protocol for pushing changes to remote Git repositories. While the HTTPS protocol allows cloning, it does NOT permit pushing changes.
+
+If we use `gh repo clone` command, we only have to care about the name of repository to clone our desired target repository.
 
