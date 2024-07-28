@@ -7,6 +7,12 @@ The image attached displays the output of the `winver` command in PowerShell, in
 
 ![image](https://github.com/user-attachments/assets/ca6cf575-2d24-4b37-835a-a89ef171fc28)
 
+### What You Will Learn
+
+You will learn how to install various commands like `git`, `julia`, `make`, and `code` using `winget`. The `winget` command enables easy installation of command-line tools, bypassing the need for a graphical user interface.
+
+O.K. let's get started.
+
 ## Using Windows PowerShell
 
 We use Windows PowerShell to execute a variety of commands for running programs like `git`, `julia`, `make`, `code` and more. To open Windows PowerShell, press the Windows key and type `Windows PowerShell`. Refer to the image provided below for guidance.
