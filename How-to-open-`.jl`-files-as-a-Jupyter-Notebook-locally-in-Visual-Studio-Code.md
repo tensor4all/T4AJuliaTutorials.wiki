@@ -4,7 +4,9 @@
 
 In this page we will show how to open `*.jl` files (e.g., `index.jl`) stored in T4AJuliaTutorials repository as a Jupyter Notebook in VS Code. This instruction might be useful when one wants to update/modify/fix our files showing them in the form of Jupyter Notebook and get clear and meaningful diffs when doing version control.
 
-## Why not store `.ìpynb` files?
+The operations described below are demonstrated on Windows; however, these operations are the same across other operating systems such as macOS and Linux.
+
+## Why not store `.ipynb` files?
 
 Since `.ipynb` files are in JSON format, they can be difficult for humans to read and compare difference between modified files and the original one. They happen to contain large image files, very long outputs and binary data which causes increasing the size of files. Generally speaking, pushing large files to Git repository is a bad practice. Git repository should contain source files, not results. If you commit large (exceeds 100MB) files to repository, GitHub may refuse your changes. 
 
