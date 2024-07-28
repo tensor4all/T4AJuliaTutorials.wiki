@@ -110,15 +110,30 @@ If you want to open `index.jl` as a Jupyter Notebook, right click and select `Op
 
 You will get the following results:
 
-There is another approaching:
+![image](https://github.com/user-attachments/assets/a84c6238-401a-47df-856e-7c4c3042b9d6)
+
+There is another approaching. On the top right in VS Code. You should see label icon `Open as a Jupyter Notebook`. Then click this.
 
 ![image](https://github.com/user-attachments/assets/de54704f-334a-44d6-b4e0-2b0379ad37a8)
 
+## How to run Jupyter Notebook with Julia kernel
 
-![image](https://github.com/user-attachments/assets/a84c6238-401a-47df-856e-7c4c3042b9d6)
+To run Jupyter Notebook with a Julia kernel in VS Code, open the command palette in VS Code and type `Notebook: Select Notebook Kernel` 
 
-Start executing code against Jupyter Kernels, save changes to notebook will result in the corresponding script file getting updated.
+![image](https://github.com/user-attachments/assets/9fa472bb-9766-4b32-a0ae-79365f8f8a8d)
 
-## How to use Jupyter Notebook in VS Code
+Then, choose the `Julia release channel`.
+
+![image](https://github.com/user-attachments/assets/df0f57cb-609c-4f61-b33b-42c92cd7664a)
+
+This action will display the `Run All` icon. Clicking this icon will execute all cells in the notebook. 
+
+![image](https://github.com/user-attachments/assets/5ccd5dc8-a82e-442f-b8bb-34e900467cda)
+
+As a result, you will see the output as expected:
+
+![image](https://github.com/user-attachments/assets/be433022-7345-4aeb-bab3-e7623201671b)
+
+## More about Jupyter Notebook in VS Code
 
 Refer the documentation: [Working with Jupyter Notebooks in Visual Studio Code](https://code.visualstudio.com/docs/datascience/jupyter-notebooks)
