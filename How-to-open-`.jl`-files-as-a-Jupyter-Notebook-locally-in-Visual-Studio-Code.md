@@ -31,28 +31,23 @@ In Visual Studio Code, also known as VS Code, you can install various extensions
 Open your terminal(Windows PowerShell if you are using Windows) and the following command:
 
 ```powershell
-PS> code --install-extension ms-toolsai.jupyter --install-extension julialang.language-julia --install-extension ms-python.python --install-extension congyiwu.vscode-jupytext
+PS> code --install-extension ms-toolsai.jupyter --install-extension julialang.language-julia --install-extension congyiwu.vscode-jupytext
 ```
 
 You will get:
 
 ```
- julialang.language-julia --install-extension ms-python.python --install-extension congyiwu.vscode-jupytext
 Installing extensions...
 Installing extension 'congyiwu.vscode-jupytext'...
 Installing extension 'julialang.language-julia'...
 Installing extension 'ms-toolsai.jupyter'...
-Installing extension 'ms-python.python'...
 Extension 'congyiwu.vscode-jupytext' v0.1.2 was successfully installed.
 Extension 'ms-toolsai.jupyter' v2024.6.0 was successfully installed.
 Extension 'julialang.language-julia' v1.103.2 was successfully installed.
-Extension 'ms-python.python' v2024.10.0 was successfully installed.
 Extension 'ms-toolsai.jupyter-keymap' v1.1.2 was successfully installed.
 Extension 'ms-toolsai.jupyter-renderers' v1.0.18 was successfully installed.
 Extension 'ms-toolsai.vscode-jupyter-cell-tags' v0.1.9 was successfully installed.
 Extension 'ms-toolsai.vscode-jupyter-slideshow' v0.1.6 was successfully installed.
-Extension 'ms-python.vscode-pylance' v2024.7.1 was successfully installed.
-Extension 'ms-python.debugpy' v2024.8.0 was successfully installed.
 ```
 
 ## Install extensions in VS Code
