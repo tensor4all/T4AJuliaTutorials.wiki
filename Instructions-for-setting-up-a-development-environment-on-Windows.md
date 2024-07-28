@@ -186,6 +186,48 @@ If you get a warning related to `Do you trust the authors of the files in this f
 
 ![image](https://github.com/user-attachments/assets/eeed3f0d-32b0-48c1-8315-377cf540bf2e)
 
+## Build T4AJuliaTutorials locally
+
+Just run `make`. You will get the following output: 
+
+```powershell
+PS> make
+julia --project scripts/jupyter_book.jl
+    CondaPkg Found dependencies: C:\Users\teras\work\tensor4all\T4AJuliaTutorials\CondaPkg.toml
+    CondaPkg Found dependencies: C:\Users\teras\.julia\packages\PythonCall\S5MOg\CondaPkg.toml
+    CondaPkg Found dependencies: C:\Users\teras\.julia\packages\PythonPlot\f591M\CondaPkg.toml
+    CondaPkg Dependencies already up to date
+Running Jupyter-Book v1.0.2
+Source Folder: C:\Users\teras\work\tensor4all\T4AJuliaTutorials
+Config Path: C:\Users\teras\work\tensor4all\T4AJuliaTutorials\_config.yml
+Output Path: C:\Users\teras\work\tensor4all\T4AJuliaTutorials\_build\html
+Running Sphinx v7.4.6
+loading translations [en]... done
+[etoc] Changing master_doc to 'ipynbs/index'
+loading pickled environment... done
+
+...
+...
+...
+
+Finished generating HTML for book.
+Your book's HTML pages are here:
+    _build\html\
+You can look at your book by opening this file in a browser:
+    _build\html\index.html
+Or paste this line directly into your browser bar:
+    file://C:\Users\teras\work\tensor4all\T4AJuliaTutorials\_build\html\index.html
+
+===============================================================================
+```
+
+As indicated in the output above, you can open HTML files created by the `make` command as follows:
+
+```powershell
+PS> .\_build\html\index.html
+```
+
+This will launch the index page of T4AJuliaTutorials!
 
 ## Conclusion
 
