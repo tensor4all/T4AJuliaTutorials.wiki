@@ -97,12 +97,27 @@ Python 3.12.4
 
 ## Open `.jl` files as a Jupyter Notebook
 
-Open your terminal
+Open your terminal and open T4AJuliaTutorials directory:
 
 ```powershell
 PS> cd path/to/T4AJuliaTutorials
 PS> code .
 ```
+
+If you want to open `index.jl` as a Jupyter Notebook, right click and select `Open as a Jupyter Notebook`.
+
+![image](https://github.com/user-attachments/assets/4875106c-581c-410d-a35f-f59b8c0f0490)
+
+You will get the following results:
+
+There is another approaching:
+
+![image](https://github.com/user-attachments/assets/de54704f-334a-44d6-b4e0-2b0379ad37a8)
+
+
+![image](https://github.com/user-attachments/assets/a84c6238-401a-47df-856e-7c4c3042b9d6)
+
+Start executing code against Jupyter Kernels, save changes to notebook will result in the corresponding script file getting updated.
 
 ## How to use Jupyter Notebook in VS Code
 
