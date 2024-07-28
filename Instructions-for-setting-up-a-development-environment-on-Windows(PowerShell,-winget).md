@@ -229,11 +229,7 @@ PS> .\_build\html\index.html
 
 This will launch the index page of T4AJuliaTutorials!
 
-## Conclusion
+## Set up a WSL development environment
 
-You should now have a fully configured development environment on your Windows machine. If you encounter any issues, please refer to the troubleshooting section or contact the support team.
-
-## Troubleshooting
-
-(Provide common issues and their solutions.)
+See https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password This is a step-by-step guide to the best practices for setting up a WSL development environment. 
 
