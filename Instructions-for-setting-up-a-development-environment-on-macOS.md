@@ -50,6 +50,8 @@ Homebrew installs [the stuff you need](https://formulae.brew.sh/formula/) that A
 As an exercise let's download pre-built notebooks:
 
 ```zsh
+% mkdir -p ~/tmp/t4a
+% cd ~/tmp/t4a
 % wget https://github.com/tensor4all/T4AJuliaTutorials/releases/download/ipynbs%2Fpreview/ipynbs.zip
 % unzip ipynbs.zip
 Archive:  ipynbs.zip
