@@ -1,4 +1,22 @@
 # How to preview pre-built jupyter notebooks locally in VS Code
 
-In this page shows how to preview our pre-built jupyter notebooks locally in VS Code. We assume you already installed [Julia](https://julialang.org/) via [juliaup](https://github.com/JuliaLang/juliaup), [Visual Studio Code(VS Code)](https://code.visualstudio.com/) and [The for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia).
+In this page shows how to preview our pre-built jupyter notebooks locally in VS Code. We assume you already installed [Julia](https://julialang.org/) via [juliaup](https://github.com/JuliaLang/juliaup), [Visual Studio Code(VS Code)](https://code.visualstudio.com/) and [The Julia extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia).
+
+## Download pre-built jupyter noteobooks
+
+Open web browser and navigate to [ipynb/preview](https://github.com/tensor4all/T4AJuliaTutorials/releases/tag/ipynbs%2Fpreview) to get pre-bilt jupyter notebooks.
+
+On macOS or Linux:
+
+```sh
+$ wget https://github.com/tensor4all/T4AJuliaTutorials/releases/download/ipynbs%2Fpreview/ipynbs.zip
+$ unzip ipynbs.zip
+```
+
+On Windows:
+
+```powershell
+PS> wget https://github.com/tensor4all/T4AJuliaTutorials/releases/download/ipynbs%2Fpreview/ipynbs.zip -O ipynbs.zip
+PS> Expand-Archive -Path ipynbs.zip -DestinationPath .
+```
 
