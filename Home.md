@@ -12,7 +12,7 @@ Welcome to the [T4AJuliaTutorials wiki!](https://github.com/tensor4all/T4AJuliaT
 
 ## Developer guide
 
-- [Hot to build T4AJuliaTutorials](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Developer-guide:-How-to-build-T4AJuliaTutorials-using-JupyterBook)
+- [Hot to setup development environment](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Developer-guide:-How-to-setup-development-environment.)
 
 - [How to open Julia files as a Jupyter Notebook in Visual Studio Code](https://github.com/tensor4all/T4AJuliaTutorials/wiki/How-to-open-Julia-files-as-a-Jupyter-Notebook-locally-in-Visual-Studio-Code)
 
