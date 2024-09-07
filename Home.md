@@ -10,11 +10,10 @@ Welcome to the [T4AJuliaTutorials wiki!](https://github.com/tensor4all/T4AJuliaT
 - [macOS](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Instructions-for-setting-up-a-development-environment-on-macOS)
 - [Linux 👷‍♀️]()
 
-### Jupyter Notebook in VS Code
-
-- [How to open Julia files as a Jupyter Notebook in Visual Studio Code](https://github.com/tensor4all/T4AJuliaTutorials/wiki/How-to-open-Julia-files-as-a-Jupyter-Notebook-locally-in-Visual-Studio-Code)
-
 ## Developer guide
 
 - [Hot to build T4AJuliaTutorials](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Developer-guide:-How-to-build-T4AJuliaTutorials-using-JupyterBook)
+
+- [How to open Julia files as a Jupyter Notebook in Visual Studio Code](https://github.com/tensor4all/T4AJuliaTutorials/wiki/How-to-open-Julia-files-as-a-Jupyter-Notebook-locally-in-Visual-Studio-Code)
+
 - [How to contribute](https://github.com/tensor4all/T4AJuliaTutorials/wiki/How-to-contribute-(create-a-pull-request)-to-this-repository-on-Windows-(for-tensor4all-developers-only))
