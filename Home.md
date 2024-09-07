@@ -2,13 +2,15 @@ Welcome to the [T4AJuliaTutorials wiki!](https://github.com/tensor4all/T4AJuliaT
 
 # Index
 
-## Setup guide
+## User guide
+
+### Setup guide
 
 - [Windows](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Instructions-for-setting-up-a-development-environment-on-Windows(PowerShell,-winget))
 - [macOS 👷‍♀️]()
 - [Linux 👷‍♀️]()
 
-## Jupyter Notebook in VS Code
+### Jupyter Notebook in VS Code
 
 - [How to open Julia files as a Jupyter Notebook in Visual Studio Code](https://github.com/tensor4all/T4AJuliaTutorials/wiki/How-to-open-Julia-files-as-a-Jupyter-Notebook-locally-in-Visual-Studio-Code)
 
