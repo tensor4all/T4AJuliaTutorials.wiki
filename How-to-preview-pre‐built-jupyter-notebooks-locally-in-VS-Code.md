@@ -65,4 +65,22 @@ code --install-extension julialang.language-julia
 code .
 ```
 
+The following screenshot pops up on your screen.
+
+<img width="1274" alt="image" src="https://github.com/user-attachments/assets/016e4eb3-436c-4a1e-a807-9d95cd150c0a">
+
+Let's click `quantics1d.ipynb` to open it. VS Code exntension renders Jupyter Notebook without Python.
+
+<img width="1260" alt="image" src="https://github.com/user-attachments/assets/8d06562f-3354-41ae-9310-7e46e617d0cb">
+
+If `Detecting Kernels`(top right on the screenshot above) persists, we should select Jupyter kernel manually.
+
+- Click `Detecting Kernels`
+- Select `Julia`
+
+<img width="1060" alt="image" src="https://github.com/user-attachments/assets/fe284ace-058c-4e18-b975-fdbea243806a">
+
+- Select `Julia release channel Julia VS Code extension`
+
+<img width="1028" alt="image" src="https://github.com/user-attachments/assets/ea263981-2195-4225-a997-68467fe72b26">
 
