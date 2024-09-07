@@ -401,6 +401,36 @@ Or to execute a single command in this environment, use:
 ...
 ...
 ...
+looking for now-outdated files... none found
+pickling environment... done
+checking consistency... done
+preparing documents... done
+copying assets...
+copying static files... done
+copying extra files... done
+copying assets: done
+writing output... [100%] ipynbs/quantics2d
+generating indices... genindex done
+writing additional pages... search done
+dumping search index in English (code: en)... done
+dumping object inventory... done
+[etoc] missing index.html written as redirect to 'ipynbs/index.html'
+build succeeded.
 
+The HTML pages are in _build/html.
+
+===============================================================================
+
+Finished generating HTML for book.
+Your book's HTML pages are here:
+    _build/html/
+You can look at your book by opening this file in a browser:
+    _build/html/index.html
+Or paste this line directly into your browser bar:
+    file:///Users/terasaki/work/atelierarith/tensor4all/T4AJuliaTutorials/_build/html/index.html
+
+===============================================================================
+
+imac:T4AJuliaTutorials%
 ```
 
