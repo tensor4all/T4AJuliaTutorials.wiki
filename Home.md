@@ -7,7 +7,7 @@ Welcome to the [T4AJuliaTutorials wiki!](https://github.com/tensor4all/T4AJuliaT
 ### Setup guide
 
 - [Windows](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Instructions-for-setting-up-a-development-environment-on-Windows(PowerShell,-winget))
-- [macOS 👷‍♀️]()
+- [macOS 👷‍♀️](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Instructions-for-setting-up-a-development-environment-on-macOS)
 - [Linux 👷‍♀️]()
 
 ### Jupyter Notebook in VS Code
