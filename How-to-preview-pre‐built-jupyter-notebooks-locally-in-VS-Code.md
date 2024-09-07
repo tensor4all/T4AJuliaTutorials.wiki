@@ -11,6 +11,24 @@ On macOS or Linux:
 ```sh
 $ wget https://github.com/tensor4all/T4AJuliaTutorials/releases/download/ipynbs%2Fpreview/ipynbs.zip
 $ unzip ipynbs.zip
+Archive:  ipynbs.zip
+  inflating: compress.ipynb
+  inflating: qft.ipynb
+  inflating: index.ipynb
+  inflating: interfacingwithitensors.ipynb
+  inflating: Manifest.toml
+  inflating: Project.toml
+  inflating: quantics1d_advanced.ipynb
+  inflating: quantics1d.ipynb
+  inflating: plots.ipynb
+  inflating: quantics2d.ipynb
+$ ls
+Manifest.toml                 plots.ipynb
+Project.toml                  qft.ipynb
+compress.ipynb                quantics1d.ipynb
+index.ipynb                   quantics1d_advanced.ipynb
+interfacingwithitensors.ipynb quantics2d.ipynb
+ipynbs.zip
 ```
 
 On Windows:
