@@ -52,7 +52,7 @@ PS> wget https://github.com/tensor4all/T4AJuliaTutorials/releases/download/ipynb
 PS> Expand-Archive -Path ipynbs.zip -DestinationPath .
 ```
 
-## Ensure extensions for VS Code
+## Ensure extensions for VS Code are installed
 
 ```
 code --install-extension ms-toolsai.jupyter 
