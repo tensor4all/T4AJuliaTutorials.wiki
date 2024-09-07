@@ -82,5 +82,11 @@ If `Detecting Kernels`(top right on the screenshot above) persists, we should se
 
 - Select `Julia release channel Julia VS Code extension`
 
+We will find `Detecting Kernels` is replaced with `Julia release channel`(see the screenshot below):
+
 <img width="1028" alt="image" src="https://github.com/user-attachments/assets/ea263981-2195-4225-a997-68467fe72b26">
 
+
+
+
+<img width="1261" alt="image" src="https://github.com/user-attachments/assets/be2ae674-aeef-4b0e-8835-b21c586f66c7">
