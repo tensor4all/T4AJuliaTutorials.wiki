@@ -38,3 +38,17 @@ PS> wget https://github.com/tensor4all/T4AJuliaTutorials/releases/download/ipynb
 PS> Expand-Archive -Path ipynbs.zip -DestinationPath .
 ```
 
+## Launch VS Code
+
+On macOS or Linux
+
+```sh
+$ code .
+```
+
+On Windows
+
+```powershell
+PS> code .
+```
+
