@@ -10,6 +10,10 @@ Welcome to the [T4AJuliaTutorials wiki!](https://github.com/tensor4all/T4AJuliaT
 - [macOS](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Instructions-for-setting-up-a-development-environment-on-macOS)
 - [Linux(Ubuntu) 👷‍♀️]()
 
+### Preview pre-built jupyter notebooks locally
+
+[TBD]()
+
 ## Developer guide
 
 - [Hot to setup development environment](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Developer-guide:-How-to-setup-development-environment.)
