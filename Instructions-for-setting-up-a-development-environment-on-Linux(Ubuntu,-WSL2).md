@@ -95,7 +95,8 @@ This will automatically install the apt repository and signing key to enable aut
 ```sh
 $ sudo apt install apt-transport-https
 $ sudo apt update
-$ sudo apt install code # or code-insiders
+$ sudo apt install code
 ```
 
+Now we can launch VS Code via `$ code .`.
 
