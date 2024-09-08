@@ -68,6 +68,34 @@ julia> exit()
 $ # Back to Bash session
 ```
 
+## Install `git`, `make` command
 
+Just run the following command:
+
+```sh
+$ sudo apt install git make -y
+```
+
+## Install Visual Studio Code (VS Code)
+
+We follow [this instruction](https://code.visualstudio.com/docs/setup/linux) to install Visual Studio Code a.k.a VS Code:
+
+Run the following commands:
+
+```sh
+$ sudo apt-get install wget gpg
+$ wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > packages.microsoft.gpg
+$ sudo install -D -o root -g root -m 644 packages.microsoft.gpg /etc/apt/keyrings/packages.microsoft.gpg
+$ echo "deb [arch=amd64,arm64,armhf signed-by=/etc/apt/keyrings/packages.microsoft.gpg] https://packages.microsoft.com/repos/code stable main" |sudo tee /etc/apt/sources.list.d/vscode.list > /dev/null
+$ rm -f packages.microsoft.gpg
+```
+
+This will automatically install the apt repository and signing key to enable auto-updating using the system's package manager. Then update the package cache and install the package using:
+
+```sh
+$ sudo apt install apt-transport-https
+$ sudo apt update
+$ sudo apt install code # or code-insiders
+```
 
 
