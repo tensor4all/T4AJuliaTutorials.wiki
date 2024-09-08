@@ -8,7 +8,7 @@ Welcome to the [T4AJuliaTutorials wiki!](https://github.com/tensor4all/T4AJuliaT
 
 - [Windows](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Instructions-for-setting-up-a-development-environment-on-Windows(PowerShell,-winget))
 - [macOS](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Instructions-for-setting-up-a-development-environment-on-macOS)
-- [Linux(Ubuntu)](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Instructions-for-setting-up-a-development-environment-on-Linux(Ubuntu,-WSL2))
+- [Linux(Ubuntu, WSL2)](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Instructions-for-setting-up-a-development-environment-on-Linux(Ubuntu,-WSL2))
 
 ### Jupyter Notebooks
 
