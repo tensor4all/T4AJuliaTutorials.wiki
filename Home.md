@@ -14,6 +14,10 @@ Welcome to the [T4AJuliaTutorials wiki!](https://github.com/tensor4all/T4AJuliaT
 
 [How to preview pre-built notebooks locally](https://github.com/tensor4all/T4AJuliaTutorials/wiki/How-to-preview-pre%E2%80%90built-jupyter-notebooks-locally-in-VS-Code)
 
+### Using Devcontainer in VS Code
+
+How to open/launch devcontainer in VS Code TBD
+
 ## Developer guide
 
 - [Hot to setup development environment](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Developer-guide:-How-to-setup-development-environment.)
