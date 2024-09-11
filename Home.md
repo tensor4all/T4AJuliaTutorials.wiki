@@ -10,6 +10,10 @@ Welcome to the [T4AJuliaTutorials wiki!](https://github.com/tensor4all/T4AJuliaT
 - [macOS](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Instructions-for-setting-up-a-development-environment-on-macOS)
 - [Linux(Ubuntu, WSL2)](https://github.com/tensor4all/T4AJuliaTutorials/wiki/Instructions-for-setting-up-a-development-environment-on-Linux(Ubuntu,-WSL2))
 
+### Visualization
+
+About Plots.jl 
+
 ### Jupyter Notebooks
 
 [How to preview pre-built notebooks locally](https://github.com/tensor4all/T4AJuliaTutorials/wiki/How-to-preview-pre%E2%80%90built-jupyter-notebooks-locally-in-VS-Code)
