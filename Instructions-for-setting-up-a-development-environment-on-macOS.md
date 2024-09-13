@@ -38,7 +38,7 @@ There is a yet another terminal application named [iTerm2](https://iterm2.com/).
 We follow [this instruction](https://julialang.org/downloads/) to download Julia. Run the following command in your terminal. Juliaup can be installed on Linux or Mac by executing
 
 ```zsh
-% curl -fsSL https://install.julialang.org | sh
+% curl -fsSL https://install.julialang.org | sh -s -- --yes
 ```
 
 This will install `juliaup` command and `julia`. You can use julia command right now!!!
