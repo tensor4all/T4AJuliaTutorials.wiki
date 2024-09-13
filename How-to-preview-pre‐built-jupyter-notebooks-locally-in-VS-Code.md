@@ -7,7 +7,7 @@ In this page shows how to preview our pre-built jupyter notebooks locally in VS 
 On macOS and Linux
 
 ```sh
-$ curl -fsSL https://install.julialang.org | sh
+$ curl -fsSL https://install.julialang.org | sh -s -- --yes
 ```
 
 On Windows
