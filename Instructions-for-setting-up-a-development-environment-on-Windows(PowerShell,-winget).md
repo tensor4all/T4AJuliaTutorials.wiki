@@ -51,7 +51,11 @@ We follow [this instruction](https://julialang.org/downloads/) to download Julia
 PS> winget install julia -s msstore
 ```
 
-Then you can use `julia` command right now!!!
+Then you can use `julia` command right now!!! If your machine does not `julia` command, try re-open Powershell again and run `julia` command. One may want to run:
+
+```powershell
+PS> juliaup add release
+```
 
 ![image](https://github.com/user-attachments/assets/74303057-d456-4562-8298-13b57d67da9d)
 
