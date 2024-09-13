@@ -5,7 +5,7 @@ This guide provides step-by-step instructions on how to set up a development env
 
 ## What You Will Learn
 
-You will learn how to install various commands like `git`, `julia`, `make`, and `code` using [Homebrew](https://brew.sh/).
+You will learn how to install various commands like `wget`, `git`, `julia`, `make`, and `code` using [Homebrew](https://brew.sh/).
 
 O.K. let's get started.
 
