@@ -18,6 +18,10 @@ About Plots.jl
 
 [How to preview pre-built notebooks locally](https://github.com/tensor4all/T4AJuliaTutorials/wiki/How-to-preview-pre%E2%80%90built-jupyter-notebooks-locally-in-VS-Code)
 
+### Pluto Notebooks
+
+[How to open Pluto notebooks]()
+
 ### Using Devcontainer in VS Code
 
 How to open/launch devcontainer in VS Code TBD
