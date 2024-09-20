@@ -141,7 +141,14 @@ In short `gh` command is great.
 
 ## Create a branch
 
-TBD
+If you're doing some work, you need to come up with a branch name in Git that's appropriate for the work you're doing.
+For example, if you have a branch named For example, if you wanted to update `quantics1d.jl`, you would do the following:
+
+```powershell
+PS> git checkout -b update-quantics1d-jl
+```
+
+This will create a branch named `update-quantics1d-jl`
 
 ## Commit changes
 
@@ -160,5 +167,30 @@ PS> git config --global user.email "your-email-here@example.com"
 
 Please refer to the official GitHub documentation [Setting your username in Git](https://docs.github.com/en/get-started/getting-started-with-git/setting-your-username-in-git) to learn more.
 
+### Commit changes
 
+If you updated `quantics1d.jl`, add `quantics1d.jl` to staging area
 
+```powershell
+PS> git add quantics1d.jl
+```
+
+Then run `git commit` with message for example:
+
+```powershell
+PS> git commit -m "Update quantics1d.jl"
+```
+
+## Push changes to remote repository
+
+Now you have updated and commited changes regarding `quantics1d.jl`. Let's push the changes to remote repository
+
+```powershell
+PS> git push origin update-quantics1d-jl
+```
+
+This will push local changes to remote repository.
+
+## Create a pull request
+
+https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
