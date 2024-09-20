@@ -51,13 +51,13 @@ We follow [this instruction](https://julialang.org/downloads/) to download Julia
 PS> winget install julia -s msstore
 ```
 
-Then you can use `julia` command right now!!! If your machine does not `julia` command, try re-open Powershell again and run `julia` command. One may want to run:
+![Screenshot 2024-08-01 213504](https://github.com/user-attachments/assets/894b05f9-faab-43e7-bb7a-a4137c26a8ce)
+
+Press `Y` as necessary. Then you can use `julia` command right now!!! If your machine does not `julia` command, try re-open Powershell again and run `julia` command. One may want to run:
 
 ```powershell
 PS> juliaup add release
 ```
-
-![image](https://github.com/user-attachments/assets/74303057-d456-4562-8298-13b57d67da9d)
 
 As of July 19, 2024, 1.10.4 is the latest stable version of Julia. Let's type `versioninfo()` to print information about the version of Julia in use.
 
@@ -94,7 +94,7 @@ Hello World!
 
 To exit Julia REPL session, just type `exit()`.
 
-```
+```julia
 julia> exit()
 PS > # Back to Windows PowerShell
 ```
@@ -191,6 +191,10 @@ If you get a warning related to `Do you trust the authors of the files in this f
 ![image](https://github.com/user-attachments/assets/eeed3f0d-32b0-48c1-8315-377cf540bf2e)
 
 ## Build T4AJuliaTutorials locally
+
+Caution: Building projects that depend on JupyterBook in Windows might encounter issues. It is recommended to use WSL2 for a smoother experience. For more information, refer to the [JupyterBook documentation on Windows](https://jupyterbook.org/en/latest/advanced/windows.html).
+
+### Running `make` command
 
 Just run `make`. You will get the following output: 
 
