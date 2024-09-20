@@ -20,7 +20,7 @@ About Plots.jl
 
 ### Pluto Notebooks
 
-[How to open Pluto notebooks]()
+[How to open Pluto notebooks](https://github.com/tensor4all/T4AJuliaTutorials/wiki/How-to-open-Pluto-notebooks)
 
 ### Using Devcontainer in VS Code
 
