@@ -2,7 +2,11 @@
 
 ## Introduction
 
-This guide provides step-by-step instructions on how to set up a development environment on Linux. We use Ubuntu as a Linux distribution. This guide also should help WSL2 users.
+This guide provides step-by-step instructions on how to set up a development environment on Linux. We use Ubuntu as a Linux distribution. This guide also should help WSL2 users. 
+
+### WSL users
+
+See https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password This is a step-by-step guide to the best practices for setting up a WSL development environment. 
 
 ## What You Will Learn
 
