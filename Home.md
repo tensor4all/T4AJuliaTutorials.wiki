@@ -12,7 +12,7 @@ Welcome to the [T4AJuliaTutorials wiki!](https://github.com/tensor4all/T4AJuliaT
 
 ### Visualization
 
-About Plots.jl 
+[Introduction to Plots.jl](https://[tensor4all.org/T4APlutoExamples/pluto_notebooks/plots.html](https://tensor4all.org/T4APlutoExamples/pluto_notebooks/plots.html)) 
 
 ### Jupyter Notebooks
 
