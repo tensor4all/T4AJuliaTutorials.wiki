@@ -24,7 +24,7 @@ Welcome to the [T4AJuliaTutorials wiki!](https://github.com/tensor4all/T4AJuliaT
 
 ### Using Devcontainer in VS Code
 
-[How to open/launch devcontainer in VS Code](https://github.com/tensor4all/T4AJuliaTutorials/wiki/How-to-open-launch-devcontainer-in-VS-Code)
+[🚧 How to open/launch devcontainer in VS Code](https://github.com/tensor4all/T4AJuliaTutorials/wiki/How-to-open-devcontainer-in-VS-Code)
 
 ## Developer guide
 
